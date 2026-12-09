@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SmartBiz Root Gitignore
 .env
 .env.local
@@ -16,3 +17,13 @@ smartbiz-backend/.idea/
 smartbiz-frontend/node_modules/
 smartbiz-frontend/dist/
 smartbiz-frontend/coverage/
+=======
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+>>>>>>> 0d78453570c70ad7f66d55018ce4076faed1b2ba

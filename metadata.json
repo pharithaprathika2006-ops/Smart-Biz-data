@@ -1,0 +1,6 @@
+{
+  "name": "SmartBiz – Business Management & Analytics Platform",
+  "description": "Enterprise full-stack business management and analytics platform for managing employees, customers, leads, sales deals, projects, tasks, notifications, and audit logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
