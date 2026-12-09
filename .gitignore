@@ -1,0 +1,18 @@
+# SmartBiz Root Gitignore
+.env
+.env.local
+.env.*
+!.env.example
+*.log
+.DS_Store
+
+# Backend (Java / Maven)
+smartbiz-backend/target/
+smartbiz-backend/.mvn/
+smartbiz-backend/*.iml
+smartbiz-backend/.idea/
+
+# Frontend (Node / Vite)
+smartbiz-frontend/node_modules/
+smartbiz-frontend/dist/
+smartbiz-frontend/coverage/
